@@ -4,7 +4,7 @@ Thanks for your interest in improving the Multi-Agent Procurement Assistant!
 
 ## Setup
 ```bash
-git clone https://github.com/<your-username>/multi-agent-procurement-assistant.git
+git clone https://github.com/mohamed123/multi-agent-procurement-assistant.git
 cd multi-agent-procurement-assistant
 python -m venv .venv && source .venv/bin/activate
 make install
