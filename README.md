@@ -157,5 +157,5 @@ Released under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Mohamed Elneel** - [LinkedIn](https://linkedin.com/in/your-linkedin-handle) · [GitHub](https://github.com/your-github-username)
+**Mohamed Elneel** - [LinkedIn](https://www.linkedin.com/in/mohamed-elneel-35b5a0305/) · [GitHub](https://github.com/mohamedelneelkhater-oss))
 
