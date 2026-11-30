@@ -117,7 +117,7 @@ html, meta = run_procurement_pipeline("4K monitor for design teams", max_budget=
 
 ## 📊 Dataset
 
-[Flipkart Products dataset on Kaggle](https://www.kaggle.com/code/mohamedelneel/multi-agent-procurement-assistant-using-crewai))
+📊 Dataset reference:[ https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products](https://www.kaggle.com/code/mohamedelneel/multi-agent-procurement-assistant-using-crewai)
 
 ## 🧪 Evaluation
 
