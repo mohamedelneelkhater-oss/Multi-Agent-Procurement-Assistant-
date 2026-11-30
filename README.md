@@ -117,7 +117,7 @@ html, meta = run_procurement_pipeline("4K monitor for design teams", max_budget=
 
 ## 📊 Dataset
 
-`data/procurement_catalog.csv` is a **curated sample catalog of 15 enterprise IT and office products** (laptops, monitors, ergonomic chairs, routers, conferencing cameras, UPS) with price, specs, warranty, vendor rating and stock status. It follows the structure of the public [Flipkart Products dataset](https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products) for reference, but the entries, vendors and URLs are **illustrative examples, not live prices**.
+[Flipkart Products dataset on Kaggle](https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products)
 
 ## 🧪 Evaluation
 
