@@ -105,7 +105,7 @@ Pick the model and budget from the settings panel, type a request or click a tes
 uvicorn apps.web_app:app --host 127.0.0.1 --port 8000
 # open http://127.0.0.1:8000
 ```
-To share it from Kaggle/Colab: `python scripts/serve_public.py` (requires [`cloudflared`](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/)).
+To share it from Kaggle: `python scripts/serve_public.py` (requires [`cloudflared`]([https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/](https://www.kaggle.com/code/mohamedelneel/multi-agent-procurement-assistant-using-crewai))).
 
 **Python API**
 ```python
