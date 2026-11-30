@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![CrewAI](https://img.shields.io/badge/CrewAI-multi--agent-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![CI](https://github.com/<your-username>/multi-agent-procurement-assistant/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mohamed123/multi-agent-procurement-assistant/actions/workflows/ci.yml/badge.svg)
 
 </div>
 
@@ -66,7 +66,7 @@ multi-agent-procurement-assistant/
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/<your-username>/multi-agent-procurement-assistant.git
+git clone https://github.com/mohamed123/multi-agent-procurement-assistant.git
 cd multi-agent-procurement-assistant
 
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
