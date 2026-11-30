@@ -105,7 +105,9 @@ Pick the model and budget from the settings panel, type a request or click a tes
 uvicorn apps.web_app:app --host 127.0.0.1 --port 8000
 # open http://127.0.0.1:8000
 ```
-To share it from Kaggle: `python scripts/serve_public.py` (requires [`cloudflared`](https://www.kaggle.com/code/mohamedelneel/multi-agent-procurement-assistant-using-crewai))).
+To share it publicly from Kaggle/Colab: `python scripts/serve_public.py` (requires [`cloudflared`](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/)).
+
+▶️ **Run it on Kaggle:** [Multi-Agent Procurement Assistant using CrewAI](https://www.kaggle.com/code/mohamedelneel/multi-agent-procurement-assistant-using-crewai)
 
 **Python API**
 ```python
@@ -117,7 +119,7 @@ html, meta = run_procurement_pipeline("4K monitor for design teams", max_budget=
 
 ## 📊 Dataset
 
-📊 Dataset reference: https://www.kaggle.com/code/mohamedelneel/multi-agent-procurement-assistant-using-crewai
+[Flipkart Products dataset on Kaggle](https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products)
 
 ## 🧪 Evaluation
 
